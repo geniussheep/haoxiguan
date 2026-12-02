@@ -1,8 +1,18 @@
 {
-  "score": 175,
+  "score": 190,
   "princessId": "elsa",
   "soundEnabled": true,
   "history": [
+    {
+      "pts": 5,
+      "reason": "✨ 特别优秀表现",
+      "time": "12/2 20:51"
+    },
+    {
+      "pts": 10,
+      "reason": "⏰ 晨间准时出发小标兵",
+      "time": "12/2 20:50"
+    },
     {
       "pts": -500,
       "reason": "🎁 兑换心愿：迪士尼乐园奇妙之旅（年卡出游）",
@@ -338,12 +348,11 @@
   "weekJumpCount": 0,
   "hasClaimedWeeklyWriting": false,
   "hasClaimedWeeklyJump": false,
-  "todayEarned": 0,
-  "lastCheckDate": "Tue Dec 01 2026",
+  "todayEarned": 15,
+  "lastCheckDate": "Wed Dec 02 2026",
   "customReasons": [
     "跳绳800",
     "及时完成作业",
-    "洗杯子",
     "叠衣服",
     "独立睡觉",
     "叠被子",
