@@ -1,8 +1,13 @@
 {
-  "score": 285,
+  "score": 310,
   "princessId": "elsa",
   "soundEnabled": true,
   "history": [
+    {
+      "pts": 25,
+      "reason": "🪢 跳绳达标500个",
+      "time": "12/10 21:09"
+    },
     {
       "pts": 40,
       "reason": "✍️ 完成1张规范字帖",
@@ -370,11 +375,11 @@
     }
   ],
   "weekWritingCount": 1,
-  "weekJumpCount": 0,
+  "weekJumpCount": 1,
   "hasClaimedWeeklyWriting": false,
   "hasClaimedWeeklyJump": false,
-  "todayEarned": 70,
-  "lastCheckDate": "Tue Dec 08 2026",
+  "todayEarned": 25,
+  "lastCheckDate": "Thu Dec 10 2026",
   "customReasons": [
     "跳绳800",
     "及时完成作业",
