@@ -1,8 +1,13 @@
 {
-  "score": 310,
+  "score": 320,
   "princessId": "elsa",
   "soundEnabled": true,
   "history": [
+    {
+      "pts": 10,
+      "reason": "✨ 特别优秀表现",
+      "time": "12/13 12:19"
+    },
     {
       "pts": 25,
       "reason": "🪢 跳绳达标500个",
@@ -378,14 +383,13 @@
   "weekJumpCount": 1,
   "hasClaimedWeeklyWriting": false,
   "hasClaimedWeeklyJump": false,
-  "todayEarned": 0,
-  "lastCheckDate": "Sat Dec 12 2026",
+  "todayEarned": 10,
+  "lastCheckDate": "Sun Dec 13 2026",
   "customReasons": [
     "跳绳800",
     "及时完成作业",
     "叠衣服",
     "独立睡觉",
-    "叠被子",
     "套垃圾袋",
     "主动阅读绘本30分钟",
     "自己主动收拾整理玩具与书桌",
