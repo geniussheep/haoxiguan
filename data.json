@@ -1,8 +1,18 @@
 {
-  "score": 320,
+  "score": 390,
   "princessId": "elsa",
   "soundEnabled": true,
   "history": [
+    {
+      "pts": 30,
+      "reason": "🔍 火眼晶晶：圈出19个好看字",
+      "time": "12/13 16:58"
+    },
+    {
+      "pts": 40,
+      "reason": "✍️ 完成1张规范字帖",
+      "time": "12/13 16:58"
+    },
     {
       "pts": 10,
       "reason": "✨ 特别优秀表现",
@@ -379,11 +389,11 @@
       "time": "10/21 20:43"
     }
   ],
-  "weekWritingCount": 1,
-  "weekJumpCount": 1,
+  "weekWritingCount": 0,
+  "weekJumpCount": 0,
   "hasClaimedWeeklyWriting": false,
   "hasClaimedWeeklyJump": false,
-  "todayEarned": 10,
+  "todayEarned": 80,
   "lastCheckDate": "Sun Dec 13 2026",
   "customReasons": [
     "跳绳800",
