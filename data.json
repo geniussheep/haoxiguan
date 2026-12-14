@@ -1,8 +1,13 @@
 {
-  "score": 390,
+  "score": 415,
   "princessId": "elsa",
   "soundEnabled": true,
   "history": [
+    {
+      "pts": 25,
+      "reason": "🪢 跳绳达标500个",
+      "time": "12/14 20:07"
+    },
     {
       "pts": 30,
       "reason": "🔍 火眼晶晶：圈出19个好看字",
@@ -390,11 +395,11 @@
     }
   ],
   "weekWritingCount": 0,
-  "weekJumpCount": 0,
+  "weekJumpCount": 1,
   "hasClaimedWeeklyWriting": false,
   "hasClaimedWeeklyJump": false,
-  "todayEarned": 80,
-  "lastCheckDate": "Sun Dec 13 2026",
+  "todayEarned": 25,
+  "lastCheckDate": "Mon Dec 14 2026",
   "customReasons": [
     "跳绳800",
     "及时完成作业",
