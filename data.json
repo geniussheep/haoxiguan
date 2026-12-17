@@ -1,8 +1,18 @@
 {
-  "score": 440,
+  "score": 475,
   "princessId": "elsa",
   "soundEnabled": true,
   "history": [
+    {
+      "pts": 10,
+      "reason": "✨ 跳绳800",
+      "time": "12/17 21:06"
+    },
+    {
+      "pts": 25,
+      "reason": "🪢 跳绳达标500个",
+      "time": "12/17 21:05"
+    },
     {
       "pts": 25,
       "reason": "🪢 跳绳达标500个",
@@ -400,10 +410,10 @@
     }
   ],
   "weekWritingCount": 0,
-  "weekJumpCount": 2,
+  "weekJumpCount": 3,
   "hasClaimedWeeklyWriting": false,
   "hasClaimedWeeklyJump": false,
-  "todayEarned": 0,
+  "todayEarned": 35,
   "lastCheckDate": "Thu Dec 17 2026",
   "customReasons": [
     "跳绳800",
