@@ -1,8 +1,13 @@
 {
-  "score": 545,
+  "score": 45,
   "princessId": "elsa",
   "soundEnabled": true,
   "history": [
+    {
+      "pts": -500,
+      "reason": "🎁 兑换心愿：迪士尼乐园奇妙之旅（年卡出游）",
+      "time": "12/22 22:04"
+    },
     {
       "pts": 30,
       "reason": "🔍 火眼晶晶：圈出18个好看字",
@@ -424,7 +429,7 @@
   "hasClaimedWeeklyWriting": false,
   "hasClaimedWeeklyJump": false,
   "todayEarned": 0,
-  "lastCheckDate": "Mon Dec 21 2026",
+  "lastCheckDate": "Wed Dec 23 2026",
   "customReasons": [
     "跳绳800",
     "及时完成作业",
